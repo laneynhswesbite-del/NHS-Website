@@ -10,7 +10,7 @@
      ======================================================================== */
   var EVENT_BANNER = {
     enabled: true,
-    text: 'Pep Rally sign-ups are open!',
+    text: 'Pep Rally Games sign-ups are open!',
     linkText: 'Sign Up',
     url: 'https://docs.google.com/forms/d/e/1FAIpQLSd0GqrS-7DQQKY5_0-HG1OuGngXbLlt6td5v7FViIRUJbjIOg/viewform?usp=sharing&ouid=113870391324682496045'
   };
