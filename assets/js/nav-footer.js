@@ -2,31 +2,6 @@
    The active nav item is read from body[data-active]. */
 
 (function () {
-  /* ========================================================================
-     TEMPORARY: Event banner. To take it down after the event, just set
-     enabled to false below (or delete this whole block plus the single
-     call to renderBanner() + insertAdjacentHTML further down). Nothing
-     else on the site needs to change either way.
-     ======================================================================== */
-  var EVENT_BANNER = {
-    enabled: false,
-    text: 'Pep Rally Games sign-ups are open!',
-    linkText: 'Sign Up',
-    url: 'https://docs.google.com/forms/d/e/1FAIpQLSd0GqrS-7DQQKY5_0-HG1OuGngXbLlt6td5v7FViIRUJbjIOg/viewform?usp=sharing&ouid=113870391324682496045'
-  };
-
-  function renderBanner() {
-    return (
-      '<div class="site-banner">' +
-        '<div class="site-banner__inner">' +
-          '<span>' + EVENT_BANNER.text + '</span>' +
-          '<a href="' + EVENT_BANNER.url + '" target="_blank" rel="noopener noreferrer">' + EVENT_BANNER.linkText + ' &rarr;</a>' +
-        '</div>' +
-      '</div>'
-    );
-  }
-  /* ===================== END TEMPORARY EVENT BANNER ===================== */
-
   var NAV_ITEMS = [
     { key: 'home', label: 'Home', href: 'index.html' },
     { label: 'About', children: [
@@ -137,12 +112,6 @@
     var footerMount = document.getElementById('site-footer');
     if (headerMount) headerMount.outerHTML = renderHeader(active);
     if (footerMount) footerMount.outerHTML = renderFooter();
-
-    /* TEMPORARY: see EVENT_BANNER block above to remove */
-    if (EVENT_BANNER.enabled) {
-      var headerEl = document.querySelector('.site-header');
-      if (headerEl) headerEl.insertAdjacentHTML('beforebegin', renderBanner());
-    }
 
     var toggle = document.getElementById('nav-toggle');
     var navLinks = document.getElementById('nav-links');

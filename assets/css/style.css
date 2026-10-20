@@ -24,42 +24,6 @@
   --font-body: 'Source Sans 3', sans-serif;
 }
 
-/* ========================================================================
-   TEMPORARY: Event banner. Delete this whole block to remove the styling
-   (pairs with the EVENT_BANNER block in assets/js/nav-footer.js).
-   ======================================================================== */
-.site-banner { background: var(--bronze); }
-
-.site-banner__inner {
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 10px 32px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 6px 14px;
-  font-family: var(--font-body);
-  text-align: center;
-}
-
-.site-banner__inner span {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--navy);
-}
-
-.site-banner__inner a {
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--navy);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.site-banner__inner a:hover { color: var(--navy-dark); }
-/* ========================= END TEMPORARY BANNER ========================= */
-
 * { box-sizing: border-box; }
 
 html { scroll-behavior: smooth; }
