@@ -14,6 +14,7 @@
         { key: 'membership', label: 'Current Membership', href: 'membership.html' },
       ] },
     { key: 'meetings', label: 'Meetings', href: 'meetings.html' },
+    { key: 'gallery', label: 'Gallery', href: 'gallery.html' },
     { key: 'contact', label: 'Contact', href: 'contact.html' },
   ];
 
@@ -83,6 +84,7 @@
               '<a href="before-membership.html">Before Membership</a>' +
               '<a href="membership.html">Current Membership</a>' +
               '<a href="meetings.html">Meetings</a>' +
+              '<a href="gallery.html">Gallery</a>' +
               '<a href="contact.html">Contact</a>' +
             '</div>' +
           '</div>' +
