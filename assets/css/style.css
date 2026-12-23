@@ -671,15 +671,6 @@ h1, h2, h3 { font-family: var(--font-display); color: var(--navy); }
   border-left: 3px solid var(--bronze);
 }
 
-.gallery-event__count {
-  flex: none;
-  font-family: var(--font-body);
-  font-size: 13px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  font-weight: 600;
-  color: var(--bronze-muted);
-}
 
 /* Full-screen photo viewer */
 body.lightbox-open { overflow: hidden; }
@@ -730,7 +721,6 @@ body.lightbox-open { overflow: hidden; }
   text-align: center;
 }
 .lightbox__event { font-weight: 600; font-size: 15px; }
-.lightbox__counter { font-size: 13px; color: var(--footer-text-muted); }
 
 .lightbox__btn {
   position: absolute;

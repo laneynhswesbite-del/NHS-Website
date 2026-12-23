@@ -9,7 +9,6 @@
 
   var img = box.querySelector('.lightbox__img');
   var eventLabel = box.querySelector('.lightbox__event');
-  var counter = box.querySelector('.lightbox__counter');
   var closeBtn = box.querySelector('.lightbox__close');
   var prevBtn = box.querySelector('.lightbox__prev');
   var nextBtn = box.querySelector('.lightbox__next');
@@ -34,7 +33,6 @@
     full.src = item.getAttribute('href');
     img.alt = thumb.alt;
     eventLabel.textContent = item.getAttribute('data-event');
-    counter.textContent = (current + 1) + ' / ' + items.length;
     preload(current + 1);
     preload(current - 1);
   }
